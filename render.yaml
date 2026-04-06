@@ -1,0 +1,8 @@
+services:
+  - type: static_site
+    name: gemma-poc
+    runtime: static
+    repo: https://github.com/sudowrite/gemma-poc
+    buildCommand: npm install && npm run build
+    publishPath: dist
+    pullRequestPreviewsEnabled: true

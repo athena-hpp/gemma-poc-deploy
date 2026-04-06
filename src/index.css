@@ -1,0 +1,15 @@
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
